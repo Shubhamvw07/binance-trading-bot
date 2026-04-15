@@ -1,0 +1,11 @@
+ ✅ Example Output
+- Order summary
+- Order response (orderId, status, executedQty, avgPrice)
+
+## 📌 Assumptions
+- Using Binance Futures Testnet
+- User provides valid API keys
+- Internet connection available
+
+## 👨‍💻 Author
+Shubham Waghmare
